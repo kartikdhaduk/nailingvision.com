@@ -21,9 +21,9 @@
 <link rel="modulepreload" href="js/world/nail.js">
 <link rel="modulepreload" href="js/world/liquid.js">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="css/site.css?v=2">
+<link rel="stylesheet" href="css/site.css?v=3">
 <script src="js/vendor/gsap.min.js" defer></script>
-<script type="module" src="js/main.js?v=2"></script>
+<script type="module" src="js/main.js?v=3"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -40,13 +40,13 @@
 
   <section class="work sheet" id="work">
     <div class="in work__head"><h2>My works</h2></div>
-    <ul class="strip" data-strip tabindex="0" aria-label="Finished sets">
+    <ul class="strip" data-strip tabindex="0" aria-label="Finished sets"><!--nv:works-->
       <li><button type="button" data-set="0"><span class="strip__pic"><img src="img/hers/jasmine.webp" width="1000" height="1070" alt="White almond nails, two with gold leaf, held in front of jasmine leaves" draggable="false"></span><span class="strip__name">White almond, gold leaf</span></button></li>
       <li><button type="button" data-set="1"><span class="strip__pic"><img src="img/hers/line.webp" width="1000" height="1596" alt="Oxblood nails beside blush nails with a dark curved line" draggable="false"></span><span class="strip__name">Oxblood line on blush</span></button></li>
       <li><button type="button" data-set="2"><span class="strip__pic"><img src="img/hers/violet.webp" width="1000" height="714" alt="Violet cat eye nails with one silver nail edged in gold" draggable="false"></span><span class="strip__name">Violet cat eye, gold edge</span></button></li>
       <li><button type="button" data-set="3"><span class="strip__pic"><img src="img/hers/cateye.webp" width="1000" height="1349" alt="Oxblood nails, two ringed with bronze" draggable="false"></span><span class="strip__name">Oxblood, bronze ring</span></button></li>
       <li><button type="button" data-set="4"><span class="strip__pic"><img src="img/hers/french.webp" width="1000" height="622" loading="lazy" alt="Glossy French nails with a fine white tip" draggable="false"></span><span class="strip__name">The classic French</span></button></li>
-    </ul>
+    <!--/nv:works--></ul>
   </section>
 
   <section class="layers" id="layers" data-dark><div class="layers__pin" data-pin>
@@ -70,16 +70,16 @@
 
   <div class="sheet sheet--both">
   <section class="menu" id="services"><div class="in">
-      <figure class="menu__pic" data-in><img src="img/hers/oxblood.webp" data-pic="oxblood" loading="lazy" width="1000" height="1200" alt="Gel polish by Drashti" class="is-on"><img src="img/hers/mehendi.webp" data-pic="mehendi" loading="lazy" width="1000" height="1200" alt="Wedding set by Drashti"><img src="img/hers/swirl.webp" data-pic="swirl" loading="lazy" width="1000" height="1200" alt="Soft gel extension by Drashti"><img src="img/hers/french.webp" data-pic="french" loading="lazy" width="1000" height="622" alt="French nails by Drashti"><img src="img/hers/presson.webp" data-pic="presson" loading="lazy" width="1000" height="1200" alt="Press-on set by Drashti"><img src="img/hers/line.webp" data-pic="line" loading="lazy" width="1000" height="1200" alt="Nail art by Drashti"></figure>
+      <figure class="menu__pic" data-in><!--nv:pictures--><img src="img/hers/oxblood.webp" data-pic="img/hers/oxblood.webp" loading="lazy" width="1000" height="1200" alt="Gel polish by Drashti" class="is-on"><img src="img/hers/mehendi.webp" data-pic="img/hers/mehendi.webp" loading="lazy" width="1000" height="1200" alt="Wedding set by Drashti"><img src="img/hers/swirl.webp" data-pic="img/hers/swirl.webp" loading="lazy" width="1000" height="1200" alt="Soft gel extension by Drashti"><img src="img/hers/french.webp" data-pic="img/hers/french.webp" loading="lazy" width="1000" height="622" alt="Temporary extension by Drashti"><img src="img/hers/presson.webp" data-pic="img/hers/presson.webp" loading="lazy" width="1000" height="1200" alt="Press-on set by Drashti"><img src="img/hers/line.webp" data-pic="img/hers/line.webp" loading="lazy" width="1000" height="1200" alt="Nail art by Drashti"><!--/nv:pictures--></figure>
       <div><h2>Services</h2>
-      <ul class="menu__list">
-        <li><a href="#book" data-pick="service=gel polish" data-show="oxblood"><span class="menu__name">Gel polish</span><span class="menu__price">₹499</span><span class="menu__what">Glossy colour on your own nails</span></a></li>
-        <li><a href="#book" data-pick="service=a wedding set" data-show="mehendi"><span class="menu__name">Wedding set</span><span class="menu__price">₹2,500</span><span class="menu__what">Extensions, stones and gold, to sit with your mehendi</span></a></li>
-        <li><a href="#book" data-pick="service=soft gel extensions" data-show="swirl"><span class="menu__name">Soft gel extension</span><span class="menu__price">₹899</span><span class="menu__what">Length and shape, with one colour</span></a></li>
-        <li><a href="#book" data-pick="service=temporary extensions" data-show="french"><span class="menu__name">Temporary extension</span><span class="menu__price">₹999</span><span class="menu__what">Extra length for an event or a few days</span></a></li>
-        <li><a href="#book" data-pick="service=a press-on set" data-show="presson"><span class="menu__name">Press-on set</span><span class="menu__price">₹499 to ₹899</span><span class="menu__what">Ten nails in your size, ready to wear</span></a></li>
-        <li><a href="#book" data-pick="service=extensions with nail art" data-show="line"><span class="menu__name">Nail art</span><span class="menu__price">₹50 a nail</span><span class="menu__what">Added to any set</span></a></li>
-      </ul>
+      <ul class="menu__list"><!--nv:services-->
+        <li><a href="#book" data-pick="service=gel polish" data-show="img/hers/oxblood.webp"><span class="menu__name">Gel polish</span><span class="menu__price">₹499</span><span class="menu__what">Glossy colour on your own nails</span></a></li>
+        <li><a href="#book" data-pick="service=a wedding set" data-show="img/hers/mehendi.webp"><span class="menu__name">Wedding set</span><span class="menu__price">₹2,500</span><span class="menu__what">Extensions, stones and gold, to sit with your mehendi</span></a></li>
+        <li><a href="#book" data-pick="service=soft gel extensions" data-show="img/hers/swirl.webp"><span class="menu__name">Soft gel extension</span><span class="menu__price">₹899</span><span class="menu__what">Length and shape, with one colour</span></a></li>
+        <li><a href="#book" data-pick="service=temporary extensions" data-show="img/hers/french.webp"><span class="menu__name">Temporary extension</span><span class="menu__price">₹999</span><span class="menu__what">Extra length for an event or a few days</span></a></li>
+        <li><a href="#book" data-pick="service=a press-on set" data-show="img/hers/presson.webp"><span class="menu__name">Press-on set</span><span class="menu__price">₹499 to ₹899</span><span class="menu__what">Ten nails in your size, ready to wear</span></a></li>
+        <li><a href="#book" data-pick="service=extensions with nail art" data-show="img/hers/line.webp"><span class="menu__name">Nail art</span><span class="menu__price">₹50 a nail</span><span class="menu__what">Added to any set</span></a></li>
+      <!--/nv:services--></ul>
       <p class="menu__after">Refills and removal are priced when you ask. Drashti confirms the total before you book.</p></div>
   </div></section>
 
@@ -106,11 +106,11 @@
 
   <div class="end" data-dark data-end>
   <section class="book" id="book"><div class="in">
-    <div class="book__head"><h2>Ask for a time</h2><p>Tuesday to Sunday, 10&nbsp;am to 6&nbsp;pm. Your choices become a message to Drashti.</p></div>
+    <div class="book__head"><h2>Ask for a time</h2><p><!--nv:hours-->Tuesday to Sunday, 10&nbsp;am to 6&nbsp;pm<!--/nv:hours-->. Your choices become a message to Drashti.</p></div>
     <div class="book__spot" data-book-spot aria-hidden="true"></div>
     <form class="form" id="form" novalidate>
       <div class="fields">
-        <label class="field"><span>Service</span><select name="service"><option value="gel polish">Gel polish</option><option value="soft gel extensions" selected>Soft gel extension</option><option value="temporary extensions">Temporary extension</option><option value="extensions with nail art">Extension with nail art</option><option value="a wedding set">Wedding set</option><option value="a press-on set">Press-on set</option><option value="a refill">Refill</option><option value="a removal">Removal</option></select></label>
+        <label class="field"><span>Service</span><select name="service"><!--nv:options--><option value="gel polish">Gel polish</option><option value="a wedding set">Wedding set</option><option value="soft gel extensions" selected>Soft gel extension</option><option value="temporary extensions">Temporary extension</option><option value="a press-on set">Press-on set</option><option value="extensions with nail art">Extension with nail art</option><option value="a refill">Refill</option><option value="a removal">Removal</option><!--/nv:options--></select></label>
         <label class="field"><span>Shape or look</span><input name="look" type="text" maxlength="80" placeholder="Almond nails in oxblood" autocomplete="off"></label>
         <label class="field"><span>Day</span><input name="day" type="date"></label>
         <label class="field"><span>Time</span><select name="time"><option value="morning">Morning</option><option value="afternoon" selected>Afternoon</option><option value="late afternoon">Late afternoon</option></select></label>
@@ -126,11 +126,12 @@
     <span class="follow__grid" aria-hidden="true"><img src="img/ig/jasmine.webp" width="480" height="480" loading="lazy" alt=""><img src="img/ig/violet.webp" width="480" height="480" loading="lazy" alt=""><img src="img/ig/mehendi.webp" width="480" height="480" loading="lazy" alt=""><img src="img/ig/line.webp" width="480" height="480" loading="lazy" alt=""><img src="img/ig/swirl.webp" width="480" height="480" loading="lazy" alt=""><img src="img/ig/cateye.webp" width="480" height="480" loading="lazy" alt=""></span></a></div></section>
   <footer class="foot" data-foot><div class="in">
   <a class="foot__logo" href="#top" aria-label="Nailing Vision, back to the top"><span data-logo></span></a>
-  <div class="foot__home" data-foot-home><p class="foot__door" data-door>Tuesday to Sunday</p><p>Tuesday to Sunday, 10&nbsp;am to 6&nbsp;pm</p><p>A home studio in Jamnagar, Gujarat</p></div>
+  <div class="foot__home" data-foot-home><p class="foot__door" data-door><!--nv:days-->Tuesday to Sunday<!--/nv:days--></p><p><!--nv:hours-->Tuesday to Sunday, 10&nbsp;am to 6&nbsp;pm<!--/nv:hours--></p><p>A home studio in Jamnagar, Gujarat</p></div>
   <div class="foot__end"><a class="chip" href="https://www.instagram.com/nailing.vision/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Instagram, @nailing.vision</a><a class="foot__top" href="#top">Back to top</a></div>
 </div></footer>
   </div>
 </main>
+<!--nv:studio--><script type="application/json" id="studio">{"days":[0,2,3,4,5,6],"open":"10:00","close":"18:00"}</script><!--/nv:studio-->
 <dialog class="view" data-view aria-label="A closer look"><img alt="" data-view-img><div class="view__bar"><p data-view-name></p><div><button type="button" data-prev aria-label="Previous set"><svg viewBox="0 0 24 24"><path d="M14.500 5.500 8 12l6.500 6.500"/></svg></button><button type="button" data-next aria-label="Next set"><svg viewBox="0 0 24 24"><path d="M9.500 5.500 16 12l-6.500 6.500"/></svg></button></div><a class="btn" href="#book" data-view-ask>Ask for this set</a></div><button class="view__x" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></dialog>
 </body>
 </html>

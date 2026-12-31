@@ -1,0 +1,121 @@
+{
+  "updated": "2026-12-31T00:00:00.000Z",
+  "hours": {
+    "days": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "open": "10:00",
+    "close": "18:00"
+  },
+  "services": [
+    {
+      "name": "Gel polish",
+      "price": "₹499",
+      "what": "Glossy colour on your own nails",
+      "ask": "gel polish",
+      "photo": {
+        "src": "img/hers/oxblood.webp",
+        "width": 1000,
+        "height": 1200
+      }
+    },
+    {
+      "name": "Wedding set",
+      "price": "₹2,500",
+      "what": "Extensions, stones and gold, to sit with your mehendi",
+      "ask": "a wedding set",
+      "photo": {
+        "src": "img/hers/mehendi.webp",
+        "width": 1000,
+        "height": 1200
+      }
+    },
+    {
+      "name": "Soft gel extension",
+      "price": "₹899",
+      "what": "Length and shape, with one colour",
+      "ask": "soft gel extensions",
+      "photo": {
+        "src": "img/hers/swirl.webp",
+        "width": 1000,
+        "height": 1200
+      }
+    },
+    {
+      "name": "Temporary extension",
+      "price": "₹999",
+      "what": "Extra length for an event or a few days",
+      "ask": "temporary extensions",
+      "photo": {
+        "src": "img/hers/french.webp",
+        "width": 1000,
+        "height": 622
+      }
+    },
+    {
+      "name": "Press-on set",
+      "price": "₹499 to ₹899",
+      "what": "Ten nails in your size, ready to wear",
+      "ask": "a press-on set",
+      "photo": {
+        "src": "img/hers/presson.webp",
+        "width": 1000,
+        "height": 1200
+      }
+    },
+    {
+      "name": "Nail art",
+      "price": "₹50 a nail",
+      "what": "Added to any set",
+      "ask": "extensions with nail art",
+      "option": "Extension with nail art",
+      "photo": {
+        "src": "img/hers/line.webp",
+        "width": 1000,
+        "height": 1200
+      }
+    }
+  ],
+  "works": [
+    {
+      "name": "White almond, gold leaf",
+      "src": "img/hers/jasmine.webp",
+      "width": 1000,
+      "height": 1070,
+      "alt": "White almond nails, two with gold leaf, held in front of jasmine leaves"
+    },
+    {
+      "name": "Oxblood line on blush",
+      "src": "img/hers/line.webp",
+      "width": 1000,
+      "height": 1596,
+      "alt": "Oxblood nails beside blush nails with a dark curved line"
+    },
+    {
+      "name": "Violet cat eye, gold edge",
+      "src": "img/hers/violet.webp",
+      "width": 1000,
+      "height": 714,
+      "alt": "Violet cat eye nails with one silver nail edged in gold"
+    },
+    {
+      "name": "Oxblood, bronze ring",
+      "src": "img/hers/cateye.webp",
+      "width": 1000,
+      "height": 1349,
+      "alt": "Oxblood nails, two ringed with bronze"
+    },
+    {
+      "name": "The classic French",
+      "src": "img/hers/french.webp",
+      "width": 1000,
+      "height": 622,
+      "alt": "Glossy French nails with a fine white tip"
+    }
+  ]
+}

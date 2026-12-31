@@ -1,6 +1,5 @@
 import { $, $$, world, lenis, still, fine, clamp } from './base.js';
-import './hero.js'; import './layers.js'; import './yours.js'; import './footer.js'; import { set } from './book.js';
-import { SETS } from './sets.js';
+import './hero.js'; import './layers.js'; import './yours.js'; import './footer.js?v=3'; import { set } from './book.js?v=3';
 import { play } from './sound.js';
 const root = document.documentElement;
 // the words paint first. the nails follow, so a slow phone never waits on an empty page
@@ -30,7 +29,8 @@ if (fine) {
 
 // one set up close
 const view = $('[data-view]'), big = $('[data-view-img]'), name = $('[data-view-name]'), hold = () => { const on = view.open; root.classList.toggle('is-held', on); on ? lenis?.stop() : lenis?.start(); }; let at = 0;
-const show = (i) => { at = (i + SETS.length) % SETS.length; const [n, , full, alt] = SETS[at]; big.src = full; big.alt = alt || n; name.textContent = n; if (!still) { big.style.animation = 'none'; void big.offsetWidth; big.style.animation = ''; } };
+const SETS = $$('[data-set]', strip).map((b) => { const i = $('img', b); return [$('.strip__name', b).textContent, i.getAttribute('src'), i.alt]; });
+const show = (i) => { at = (i + SETS.length) % SETS.length; const [n, full, alt] = SETS[at]; big.src = full; big.alt = alt || n; name.textContent = n; if (!still) { big.style.animation = 'none'; void big.offsetWidth; big.style.animation = ''; } };
 const look = (i) => { show(i); view.showModal(); hold(); play.tone(440, { a: 0.03, d: 1, v: 0.035 }); };
 strip.addEventListener('click', (e) => { const c = e.target.closest('[data-set]'); if (c && moved < 6) look(+c.dataset.set); moved = 0; });
 view.addEventListener('close', hold);
@@ -41,7 +41,7 @@ $('[data-view-ask]').addEventListener('click', () => { set('look', name.textCont
 
 // the picture beside the prices follows the service being read
 const shots = $$('[data-pic]'), rows = $$('[data-show]'); let on = shots[0];
-const swap = (id) => { const n = shots.find((p) => p.dataset.pic === id); if (n === on) return; shots.forEach((p) => p.classList.remove('was-on')); on.classList.replace('is-on', 'was-on'); void n.offsetWidth; n.classList.add('is-on'); on = n; };
+const swap = (id) => { const n = shots.find((p) => p.dataset.pic === id); if (!n || n === on) return; shots.forEach((p) => p.classList.remove('was-on')); on.classList.replace('is-on', 'was-on'); void n.offsetWidth; n.classList.add('is-on'); on = n; };
 rows.forEach((r) => { r.addEventListener('pointerenter', (e) => e.pointerType === 'mouse' && swap(r.dataset.show)); r.addEventListener('focus', () => swap(r.dataset.show)); });
 
 // the conversation arrives the way it did

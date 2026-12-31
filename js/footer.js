@@ -3,7 +3,7 @@ import { $, world, gsap, still } from './base.js';
 import { STUDIO, shared } from './world/studio.js';
 import { liquidUniforms } from './world/liquid.js';
 import { Photo } from './world/photo.js';
-import { doorSign } from './studio.js';
+import { doorSign } from './studio.js?v=3';
 const el = $('[data-foot]'), logo = $('[data-logo]', el), door = $('[data-door]', el), home = $('[data-foot-home]', el), T = world.T;
 const sign = () => { door.textContent = doorSign(); }; sign(); setInterval(sign, 60000);
 // img/logo-relief.webp: the logo blown up like a bead of polish. red and green are the direction of the surface, blue is where the letters are
