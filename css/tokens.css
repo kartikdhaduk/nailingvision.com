@@ -1,0 +1,13 @@
+/* Version 10, the silk: colours, faces and sizes. The same family as version 8 */
+@font-face { font-family: "EB Garamond"; src: url("../fonts/garamond.woff2") format("woff2"); font-weight: 400 800; font-display: swap; }
+@font-face { font-family: "Albert Sans"; src: url("../fonts/albert.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122; }
+@font-face { font-family: "Albert Sans"; src: url("../fonts/albert-ext.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02FF, U+20A0-20AB, U+20AD-20C0; }
+:root {
+  --color-mask: #000; --color-paper: #fbfafd; --color-paper-2: #f2eff8; --color-ink: #170f45; --color-ink-2: #57507a; --color-rule: #b4acd0; --color-accent: #21155f; --color-accent-ink: #fbfafd; --color-accent-hover: #3a2a8c; --color-focus: #3a2a8c; --color-option: #fbfafd; --color-option-ink: #170f45; --scheme: light; --color-deep: #0e0833; --color-on-deep: #f3effc; --color-on-deep-2: #bbb0da; --color-gold: #a88444;
+  --fade-0: rgb(251 250 253 / 0); --fade-1: rgb(251 250 253 / 0.93); --fade-2: rgb(251 250 253 / 0.7); --fade-3: rgb(251 250 253 / 0.28); --glass: rgb(255 255 255 / 0.66); --glass-solid: rgb(251 250 253 / 0.95); --glass-edge: rgb(255 255 255 / 0.75); --glass-shine: rgb(255 255 255 / 0.9); --glass-shade: rgb(23 15 69 / 0.14); --glass-line: rgb(23 15 69 / 0.07); --glass-dark: rgb(38 27 98 / 0.42); --glass-dark-solid: rgb(24 16 70 / 0.95); --glass-dark-edge: rgb(220 210 255 / 0.2); --glass-hover: rgb(23 15 69 / 0.07); --glass-dark-hover: rgb(255 255 255 / 0.12); --veil: rgb(14 8 51 / 0.95); --bubble: #ebe7f4; --bubble-her: #4a3fd6;
+  --font-display: "EB Garamond", "Garamond", serif; --font-body: "Albert Sans", ui-sans-serif, sans-serif; --weight-display: 400; --track-display: -0.028em;
+  --text-hero: clamp(2.75rem, 12.4vw, 4.5rem); --text-section: clamp(2.75rem, 11vw, 4.75rem); --text-line: clamp(2.25rem, 9.4vw, 4.75rem); --text-step: clamp(2rem, 8vw, 3rem); --text-item: clamp(1.625rem, 6.6vw, 2.125rem); --text-letter: clamp(1.5rem, 6vw, 2rem);
+  --radius-sheet: clamp(28px, 4vw, 52px); --silk: linear-gradient(160deg, #efeaf7, #ded5ee); --veil-paper: rgb(251 250 253 / 0.98);
+  --container: 1240px; --gutter: clamp(20px, 4.4vw, 64px); --radius-btn: 999px; --space-section: clamp(72px, 9vw, 128px);
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-open: cubic-bezier(0.7, 0, 0.15, 1);
+}
