@@ -37,7 +37,7 @@ view.addEventListener('close', hold);
 $('[data-prev]').addEventListener('click', () => show(at - 1)); $('[data-next]').addEventListener('click', () => show(at + 1)); $('[data-close]').addEventListener('click', () => view.close());
 view.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') show(at - 1); if (e.key === 'ArrowRight') show(at + 1); }); view.addEventListener('click', (e) => { if (e.target === big || e.target === view) view.close(); });
 // closed first, so the page can scroll again before the link travels
-$('[data-view-ask]').addEventListener('click', () => { set('look', name.textContent.toLowerCase()); view.close(); root.classList.remove('is-held'); lenis?.start(); });
+$('[data-view-ask]').addEventListener('click', () => { set('look', name.textContent.toLowerCase() || `photo ${at + 1} in My works`); view.close(); root.classList.remove('is-held'); lenis?.start(); });
 
 // the picture beside the prices follows the service being read
 const shots = $$('[data-pic]'), rows = $$('[data-show]'); let on = shots[0];
