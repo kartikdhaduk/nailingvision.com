@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T22:10:40.339Z",
+  "updated": "2026-12-31T22:32:25.896Z",
   "hours": {
     "days": [
       0,
@@ -82,6 +82,174 @@
     }
   ],
   "works": [
+    {
+      "name": "Blush, gold detail",
+      "src": "img/works/myc528rw-brg1q.webp",
+      "width": 1000,
+      "height": 761
+    },
+    {
+      "name": "Oxblood swirl",
+      "src": "img/works/myc528tl-g8ud1.webp",
+      "width": 1000,
+      "height": 1129
+    },
+    {
+      "name": "Oxblood swirl",
+      "src": "img/works/myc528vp-fedmw.webp",
+      "width": 957,
+      "height": 1525
+    },
+    {
+      "name": "Pink swirl",
+      "src": "img/works/myc528xx-a73jl.webp",
+      "width": 941,
+      "height": 1583
+    },
+    {
+      "name": "Glossy coral",
+      "src": "img/works/myc528zf-m9smx.webp",
+      "width": 964,
+      "height": 1069
+    },
+    {
+      "name": "Pink nail art",
+      "src": "img/works/myc5291r-csph4.webp",
+      "width": 951,
+      "height": 1573
+    },
+    {
+      "name": "Blush swirl",
+      "src": "img/works/myc5293v-dwiwr.webp",
+      "width": 1000,
+      "height": 1510
+    },
+    {
+      "name": "Glossy blush",
+      "src": "img/works/myc5295y-bar03.webp",
+      "width": 1000,
+      "height": 1484
+    },
+    {
+      "name": "White starfish",
+      "src": "img/works/myc52983-mcw5s.webp",
+      "width": 1000,
+      "height": 1478
+    },
+    {
+      "name": "Blush, gold detail",
+      "src": "img/works/myc529a8-klfo5.webp",
+      "width": 1000,
+      "height": 1502
+    },
+    {
+      "name": "Bridal pearl",
+      "src": "img/works/myc529cb-h3mlw.webp",
+      "width": 1000,
+      "height": 1489
+    },
+    {
+      "name": "Pink, gold detail",
+      "src": "img/works/myc529ec-zb0of.webp",
+      "width": 1000,
+      "height": 1499
+    },
+    {
+      "name": "Red hearts",
+      "src": "img/works/myc529gb-ei3vg.webp",
+      "width": 954,
+      "height": 1548
+    },
+    {
+      "name": "Lavender nail art",
+      "src": "img/works/myc529id-nzsez.webp",
+      "width": 943,
+      "height": 1600
+    },
+    {
+      "name": "Silver floral",
+      "src": "img/works/myc529km-n5fyu.webp",
+      "width": 1000,
+      "height": 1523
+    },
+    {
+      "name": "Red bow",
+      "src": "img/works/myc529mv-nzgtr.webp",
+      "width": 1000,
+      "height": 1515
+    },
+    {
+      "name": "Hot pink nail art",
+      "src": "img/works/myc529p0-1vcw7.webp",
+      "width": 1000,
+      "height": 1516
+    },
+    {
+      "name": "Navy nail art",
+      "src": "img/works/myc529r4-ej82y.webp",
+      "width": 950,
+      "height": 1600
+    },
+    {
+      "name": "Navy floral",
+      "src": "img/works/myc529ti-w9ce4.webp",
+      "width": 961,
+      "height": 1561
+    },
+    {
+      "name": "Navy bow",
+      "src": "img/works/myc529vf-9wp6l.webp",
+      "width": 945,
+      "height": 1536
+    },
+    {
+      "name": "Blush press-on set",
+      "src": "img/works/myc529ww-7d2uj.webp",
+      "width": 916,
+      "height": 1312
+    },
+    {
+      "name": "Pink press-on set",
+      "src": "img/works/myc529yg-vzyth.webp",
+      "width": 1000,
+      "height": 1093
+    },
+    {
+      "name": "Pink press-on set",
+      "src": "img/works/myc52a0f-1mzsj.webp",
+      "width": 951,
+      "height": 1269
+    },
+    {
+      "name": "Plum bow",
+      "src": "img/works/myc52a2n-d63i3.webp",
+      "width": 1000,
+      "height": 1403
+    },
+    {
+      "name": "Blush starfish",
+      "src": "img/works/myc52a4b-rzqcg.webp",
+      "width": 1000,
+      "height": 1226
+    },
+    {
+      "name": "",
+      "src": "img/works/myc52a6q-wdvsl.webp",
+      "width": 1000,
+      "height": 1521
+    },
+    {
+      "name": "Plum leopard",
+      "src": "img/works/myc52a8i-9h5al.webp",
+      "width": 1000,
+      "height": 1396
+    },
+    {
+      "name": "Blush press-on set",
+      "src": "img/works/myc52aa8-co6dh.webp",
+      "width": 1000,
+      "height": 1270
+    },
     {
       "name": "White almond, gold leaf",
       "src": "img/hers/jasmine.webp",
