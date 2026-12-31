@@ -21,9 +21,9 @@
 <link rel="modulepreload" href="js/world/nail.js">
 <link rel="modulepreload" href="js/world/liquid.js">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="css/site.css?v=3">
+<link rel="stylesheet" href="css/site.css?v=4">
 <script src="js/vendor/gsap.min.js" defer></script>
-<script type="module" src="js/main.js?v=4"></script>
+<script type="module" src="js/main.js?v=5"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -75,6 +75,7 @@
       <li><button type="button" data-set="31"><span class="strip__pic"><img src="img/hers/cateye.webp" width="1000" height="1349" loading="lazy" alt="Oxblood nails, two ringed with bronze" draggable="false"></span><span class="strip__name">Oxblood, bronze ring</span></button></li>
       <li><button type="button" data-set="32"><span class="strip__pic"><img src="img/hers/french.webp" width="1000" height="622" loading="lazy" alt="Glossy French nails with a fine white tip" draggable="false"></span><span class="strip__name">The classic French</span></button></li>
     <!--/nv:works--></ul>
+    <div class="in work__more" data-more hidden><button class="link" type="button" data-all-open aria-haspopup="dialog">Show all works</button></div>
   </section>
 
   <section class="layers" id="layers" data-dark><div class="layers__pin" data-pin>
@@ -160,6 +161,7 @@
   </div>
 </main>
 <!--nv:studio--><script type="application/json" id="studio">{"days":[0,2,3,4,5,6],"open":"10:00","close":"18:00"}</script><!--/nv:studio-->
+<dialog class="all" data-all aria-labelledby="all-title" data-lenis-prevent><div class="all__head"><h2 id="all-title">My works</h2><button class="all__x" type="button" data-all-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><ul class="all__grid" data-all-grid></ul></dialog>
 <dialog class="view" data-view aria-label="A closer look"><img alt="" data-view-img><div class="view__bar"><p data-view-name></p><div><button type="button" data-prev aria-label="Previous set"><svg viewBox="0 0 24 24"><path d="M14.500 5.500 8 12l6.500 6.500"/></svg></button><button type="button" data-next aria-label="Next set"><svg viewBox="0 0 24 24"><path d="M9.500 5.500 16 12l-6.500 6.500"/></svg></button></div><a class="btn" href="#book" data-view-ask>Ask for this set</a></div><button class="view__x" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></dialog>
 </body>
 </html>

@@ -28,16 +28,23 @@ if (fine) {
 }
 
 // one set up close
-const view = $('[data-view]'), big = $('[data-view-img]'), name = $('[data-view-name]'), hold = () => { const on = view.open; root.classList.toggle('is-held', on); on ? lenis?.stop() : lenis?.start(); }; let at = 0;
+const view = $('[data-view]'), big = $('[data-view-img]'), name = $('[data-view-name]'), all = $('[data-all]'), hold = () => { const on = view.open || all.open; root.classList.toggle('is-held', on); on ? lenis?.stop() : lenis?.start(); }; let at = 0;
 const SETS = $$('[data-set]', strip).map((b) => { const i = $('img', b); return [$('.strip__name', b).textContent, i.getAttribute('src'), i.alt]; });
 const show = (i) => { at = (i + SETS.length) % SETS.length; const [n, full, alt] = SETS[at]; big.src = full; big.alt = alt || n; name.textContent = n; if (!still) { big.style.animation = 'none'; void big.offsetWidth; big.style.animation = ''; } };
 const look = (i) => { show(i); view.showModal(); hold(); play.tone(440, { a: 0.03, d: 1, v: 0.035 }); };
 strip.addEventListener('click', (e) => { const c = e.target.closest('[data-set]'); if (c && moved < 6) look(+c.dataset.set); moved = 0; });
 view.addEventListener('close', hold);
+// every set, in a box that scrolls. a photo in it opens up close, and closing that comes back here
+if (SETS.length > 6) {
+  const grid = $('[data-all-grid]'); $('[data-more]').hidden = false; $('[data-all-open]').textContent = `Show all ${SETS.length} works`;
+  $('[data-all-open]').addEventListener('click', () => { if (!grid.children.length) grid.append(...$$('[data-set]', strip).map((b) => { const li = document.createElement('li'), c = b.cloneNode(true), i = $('img', c); i.loading = 'lazy'; i.removeAttribute('style'); li.append(c); return li; })); all.showModal(); all.scrollTop = 0; hold(); });
+  grid.addEventListener('click', (e) => { const c = e.target.closest('[data-set]'); if (c) look(+c.dataset.set); });
+}
+all.addEventListener('close', hold); $('[data-all-close]').addEventListener('click', () => all.close()); all.addEventListener('click', (e) => { if (e.target !== all) return; const r = all.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) all.close(); });
 $('[data-prev]').addEventListener('click', () => show(at - 1)); $('[data-next]').addEventListener('click', () => show(at + 1)); $('[data-close]').addEventListener('click', () => view.close());
 view.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') show(at - 1); if (e.key === 'ArrowRight') show(at + 1); }); view.addEventListener('click', (e) => { if (e.target === big || e.target === view) view.close(); });
 // closed first, so the page can scroll again before the link travels
-$('[data-view-ask]').addEventListener('click', () => { set('look', name.textContent.toLowerCase() || `photo ${at + 1} in My works`); view.close(); root.classList.remove('is-held'); lenis?.start(); });
+$('[data-view-ask]').addEventListener('click', () => { set('look', name.textContent.toLowerCase() || `photo ${at + 1} in My works`); view.close(); all.close(); root.classList.remove('is-held'); lenis?.start(); });
 
 // the picture beside the prices follows the service being read
 const shots = $$('[data-pic]'), rows = $$('[data-show]'); let on = shots[0];
