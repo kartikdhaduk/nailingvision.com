@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T00:00:00.000Z",
+  "updated": "2026-12-31T22:09:56.789Z",
   "hours": {
     "days": [
       0,
@@ -15,7 +15,7 @@
   "services": [
     {
       "name": "Gel polish",
-      "price": "₹499",
+      "price": "₹500",
       "what": "Glossy colour on your own nails",
       "ask": "gel polish",
       "photo": {
