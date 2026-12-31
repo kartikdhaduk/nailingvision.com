@@ -36,7 +36,7 @@ strip.addEventListener('click', (e) => { const c = e.target.closest('[data-set]'
 view.addEventListener('close', hold);
 // every set, in a box that scrolls. a photo in it opens up close, and closing that comes back here
 if (SETS.length > 6) {
-  const grid = $('[data-all-grid]'); $('[data-more]').hidden = false; $('[data-all-open]').textContent = `Show all ${SETS.length} works`;
+  const grid = $('[data-all-grid]'); $('[data-more]').hidden = false;
   $('[data-all-open]').addEventListener('click', () => { if (!grid.children.length) grid.append(...$$('[data-set]', strip).map((b) => { const li = document.createElement('li'), c = b.cloneNode(true), i = $('img', c); i.loading = 'lazy'; i.removeAttribute('style'); li.append(c); return li; })); all.showModal(); all.scrollTop = 0; hold(); });
   grid.addEventListener('click', (e) => { const c = e.target.closest('[data-set]'); if (c) look(+c.dataset.set); });
 }
