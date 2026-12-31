@@ -1,14 +1,13 @@
 import { $, $$, world, lenis, still, fine, clamp } from './base.js';
 import './hero.js'; import './layers.js'; import './yours.js'; import './footer.js'; import { set } from './book.js';
 import { SETS } from './sets.js';
-import { play, toggleSound, onSound } from './sound.js';
+import { play } from './sound.js';
 const root = document.documentElement;
 // the words paint first. the nails follow, so a slow phone never waits on an empty page
 const boot = () => world.boot(); document.visibilityState === 'visible' ? requestAnimationFrame(() => setTimeout(boot, 60)) : setTimeout(boot, 60);
 
 // the glass menu darkens over the ink
 const nav = $('[data-nav]'), dark = $$('[data-dark]'), tint = () => nav.classList.toggle('is-dark', dark.some((d) => { const r = d.getBoundingClientRect(); return r.top < 46 && r.bottom > 46; })); addEventListener('scroll', tint, { passive: true }); addEventListener('resize', tint); tint();
-const b = $('[data-sound]'); if (window.AudioContext || window.webkitAudioContext) { b.hidden = false; b.addEventListener('click', () => { if (toggleSound()) [147, 294, 440].forEach((n, i) => play.tone(n, { a: 0.4 + i * 0.15, d: 2.6, v: 0.045 })); }); onSound((on) => b.setAttribute('aria-pressed', on)); }
 
 // things arrive once, quietly
 if (!still) {
